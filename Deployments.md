@@ -27,7 +27,9 @@ cd /usr/src/myapp && gcloud app deploy --project ${CLOUDSDK_CORE_PROJECT} --quie
 ```
 
 You can run one-off commands too:
+
 `docker run drewkhoury/gcp-dev:latest bash -c 'gcloud app deploy --quiet'`
 
 Or just shell into the container:
+
 `docker run drewkhoury/gcp-dev:latest bash`
