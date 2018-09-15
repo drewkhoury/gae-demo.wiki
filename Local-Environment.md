@@ -1,5 +1,3 @@
-# Local Environment
-
 Spin up your own Google Cloud locally!
 
 You should be able to use `docker-compose up local`, however after inspecting the compose file, you may want to make modifications, or run `docker` commands yourself.
